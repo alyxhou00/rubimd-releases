@@ -1,6 +1,8 @@
 # RubiMD
 
-A lightweight desktop app to open a Markdown file and edit it right away.
+A lightweight desktop app to open a Markdown file in an aesthetically pleasing view. In this era when LLMs prevail, we inevitably need a good way to view and edit Markdown files.
+
+<img width="2560" height="852" alt="image" src="https://github.com/user-attachments/assets/7a7179c8-d83c-40f8-8333-a5c68b116c38" />
 
 It opens rendered, and you edit in place, like a note-taking app.
 Plain Markdown editing is, of course, also possible.
@@ -10,7 +12,7 @@ Emphasis, links and tables also work next to Chinese and Japanese text.
 
 The name comes from ruby (ルビ), the typesetting term for furigana, plus MD for Markdown.
 
-This repository holds only the releases. The source code is not public.
+This repository holds only the releases.
 
 ## Install
 
